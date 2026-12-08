@@ -3,7 +3,7 @@
 # Dnyanesh Shivraj Shinde
 
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Dnyanesh Shinde - QA Automation Engineer" width="100%">
+  <img src="https://github.com/DNYANA645/DNYANA645/blob/main/Dark%20GitHub%20QA%20Automation%20Profile%20Banner.png" alt="Dnyanesh Shinde - QA Automation Engineer" width="100%">
 </p>
 
 <p align="center">
