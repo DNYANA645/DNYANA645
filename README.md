@@ -1,159 +1,168 @@
-<h1 align="center">🚀 Dnyanesh Shivraj Shinde 🚀</h1>
+# Dnyanesh Shivraj Shinde
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Aspiring+Data+Scientist+%26;Real-Time+AI%2C+IoT%2C+ML+Builder;Driven+by+Purpose+%26+Problem+Solving&center=true&width=500&height=45&color=F75C00&vCenter=true&size=22"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/DNYANA645/DNYANA645/raw/main/Dnyanesh_Shinde_Resume.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/📄 Download_My_Resume-orange?style=for-the-badge&logo=google-drive&logoColor=white">
-  </a>
-</p>
-
----
-
-<img align="right" alt="Working GIF" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" height="220"/>
-
-### 👋 Hi there, I'm Dnyanesh Shinde!
-
-🎓Final-year B.Tech student at Suryodaya College of Engineering and Technology  
-
-🧠 Passionate about **AI, ML, IoT**, and solving real-world problems  
-
-💻 Skilled in building **AI-powered web apps**, **real-time IoT systems**, and **data-driven solutions**
-
-🚀 Always building, improving, and learning — one project at a time  
-
-🎯 Current focus: **Healthcare AI**, **Digital Security**, **Smart Automation**
-
----
-
-## 🛠️ Tech Stack & Tools
-
-➖➖➖➖  
-</br>
-
-**Languages:**  
-![Python](https://img.shields.io/badge/-Python-000?style=for-the-badge&logo=python)&nbsp;
-![Java](https://img.shields.io/badge/-Java-000?style=for-the-badge&logo=java)&nbsp;
-![C](https://img.shields.io/badge/-C-000?style=for-the-badge&logo=c&logoColor=white)&nbsp;
-![C++](https://img.shields.io/badge/-C++-000?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-000?style=for-the-badge&logo=html5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-000?style=for-the-badge&logo=css3)&nbsp;
-</br>➖➖➖➖  
-</br>
-
-**Data & AI Tools:**  
-![Pandas](https://img.shields.io/badge/-Pandas-000?style=for-the-badge&logo=pandas)&nbsp;
-![NumPy](https://img.shields.io/badge/-NumPy-000?style=for-the-badge&logo=numpy)&nbsp;
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-000?style=for-the-badge&logo=matplotlib)&nbsp;
-![Seaborn](https://img.shields.io/badge/-Seaborn-000?style=for-the-badge&logo=seaborn)&nbsp;
-![Streamlit](https://img.shields.io/badge/-Streamlit-000?style=for-the-badge&logo=streamlit)&nbsp;
-</br>➖➖➖➖  
-</br>
-
-**Platforms:**  
-![Google Colab](https://img.shields.io/badge/-Colab-000?style=for-the-badge&logo=googlecolab)&nbsp;
-![Jupyter](https://img.shields.io/badge/-Jupyter-000?style=for-the-badge&logo=jupyter)&nbsp;
-![Arduino](https://img.shields.io/badge/-Arduino-000?style=for-the-badge&logo=arduino)&nbsp;
-![VS Code](https://img.shields.io/badge/-VS%20Code-000?style=for-the-badge&logo=visualstudiocode)&nbsp;
-</br>➖➖➖➖  
-
----
-
-## 💼 Experience
-
-**🔹 Credora (Virtual Data Science Internship)**  
-*May 2025 – June 2025*  
-→ Built machine learning models and real-world data pipelines  
-
-**🔹 Dysmech Competency Services Pvt. Ltd. – Data Analytics**  
-*Aug 2023 – Feb 2024*  
-→ Exploratory Data Analysis + dashboards  
-
-**🔹 Dysmech Competency Services Pvt. Ltd. – IoT Projects**  
-*Nov 2022 – Mar 2023*  
-→ IoT systems with real-time monitoring using Thingworx
-
----
-
-## 📌 Highlight Projects
-
-### 🧠 Heart Attack Risk Prediction Web App
-AI web app using **Random Forest** to predict risk + triggers **SOS alerts** via SMS/email.  
-Built with Streamlit, includes health suggestions and real-time monitoring.  
-🌐 [Live Demo](https://heartlty-heartattackdetector-gbodf5ebhxr6c4xiebcvad.streamlit.app)
-
----
-
-### 🤖 Social Media Spam Detector
-Detects and flags fake/spam social media accounts using ML & behavioral profiling.  
-Streamlit-based UI + real-time prediction.
-
----
-
-### 🪟 Smart Curtain Controller (IoT)
-Automates curtains via ESP8266 module — schedule/remote/sensor control.  
-Enhances energy efficiency & smart living.
-
----
-
-## 🏅 Achievements
-
-🏆 1st Rank – National Debate Competition (TECH-KRUTI 2K25)  
-🏅 1st Rank – International Project Paper Presentation (2025)  
-🥈 2nd Rank – Datathon ENVISION (2025)  
-🥈 2nd Rank – Paper Presentation @ BIOFUSION Techfest (2025)  
-🏆 1st Rank – PPT Presentation (2023)  
-🥉 3rd Rank – Classical Instrument RTMNU Level (2023)
-
----
-
-## 📜 Certifications
-
-- 📘 *Intro to Data Analytics* – Empowering Business Insights  
-- 📗 *IoT with Thingworx*  
-- 📕 *Barclays LifeSkills Program*  
-- 📙 *Ideathon @ SCET Techfest*  
-- 📘 *NPTEL Certified*  
-- 📜 *Research Publication – IJRCIT*
-
----
-
-## 🎤 Extras
-
-🎭 Cultural Head at college, organized & anchored major events  
-🎤 Known for public speaking & stage presence  
-
----
-
-## 📊 GitHub Stats
+### QA Automation Engineer | TypeScript | Playwright | Software Testing
 
 <p align="center">
   <a href="https://github.com/DNYANA645">
-    <img src="https://streak-stats.demolab.com?user=DNYANA645&theme=tokyonight" width="400" height="200"/>
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github"/>
   </a>
-  <a href="https://github.com/DNYANA645">
-    <img src="https://github-readme-stats.vercel.app/api?username=DNYANA645&show_icons=true&theme=tokyonight&count_private=true" width="380" height="200"/>
+  <a href="https://www.linkedin.com/in/dnyanesh-shinde-622706310">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin"/>
   </a>
 </p>
 
 ---
 
-## 📫 Connect With Me
+## Professional Summary
 
-- 🔗 LinkedIn: [Dnyanesh Shinde](https://www.linkedin.com/in/dnyanesh-shinde-622706310)  
-- 💻 GitHub: [@DNYANA645](https://github.com/DNYANA645)  
-- ✉️ Email: dnyaneshshinde645@gmail.com  
-- 📱 Phone: +91 7822966398  
+I am a software testing professional currently working as a Technical Mentor at **Test Yantra Software Solutions**, with a strong focus on test automation using TypeScript and Playwright.
+
+My technical interests include browser automation, automation framework development, software quality engineering, database testing, and modern testing practices.
+
+Alongside my professional responsibilities, I work on strengthening my automation engineering skills through practical implementations, framework development, debugging, and continuous learning.
+
+I believe in writing maintainable automation code, understanding application behavior, and building reliable software through effective testing.
+
+## Current Role
+
+**Technical Mentor | Test Yantra Software Solutions**
+
+*2026 – Present*
+
+- Deliver technical training in TypeScript and Playwright automation.
+- Mentor students and working professionals in automation testing.
+- Design practical coding exercises and technical assessments.
+- Guide learners in browser automation, test execution, debugging, and framework concepts.
+- Explain automation architecture, fixtures, locators, and reusable testing approaches.
+- Develop structured learning materials and interview preparation resources.
+
+## Technical Expertise
+
+**Programming & Query Languages**
+
+- TypeScript
+- JavaScript
+- SQL
+- Java
+- Python
+
+**Automation & Testing**
+
+- Playwright
+- Manual Testing Fundamentals
+- Browser Automation
+- Page Object Model (POM)
+- Test Execution and Debugging
+- Test Case Design
+
+**Database & Development Tools**
+
+- MySQL
+- Git
+- GitHub
+- Visual Studio Code
+- Node.js
+
+**Currently Expanding**
+
+- API Testing
+- API Automation
+- CI/CD
+- Jenkins
+- Docker
+- Cucumber and BDD
+
+## Engineering Projects
+
+### Playwright Automation Practice
+
+**Technologies:** TypeScript | Playwright | Node.js
+
+- Implementing browser automation using Playwright.
+- Working with browser, context, and page fixtures.
+- Developing reusable test scripts and automation components.
+- Exploring Page Object Model architecture.
+- Practicing test execution, debugging, and reporting.
+
+### ECG Signal Analysis Using AI-Powered Embedded Systems
+
+**Technologies:** Raspberry Pi | AD8232 | ADS1115 | MAX30102 | React | Node.js | SQL
+
+- Developed an embedded healthcare monitoring solution.
+- Worked on ECG signal acquisition and feature extraction.
+- Integrated embedded hardware with a web-based application.
+- Explored real-time health parameter monitoring.
+
+### Social Media Spam Detection
+
+**Technologies:** Python | Machine Learning | Streamlit
+
+- Developed a machine learning application to identify suspicious social media accounts.
+- Explored data preprocessing, behavioral analysis, and classification.
+- Built an interactive prediction interface using Streamlit.
+
+### Smart Curtain Automation
+
+**Technologies:** ESP8266 | Arduino | IoT
+
+- Developed an IoT-based automated curtain control system.
+- Explored sensor-based, scheduled, and remote-control functionality.
+
+## Previous Professional Experience
+
+**Data Science Intern | Credora**  
+*May 2025 – June 2025*
+
+- Worked on machine learning concepts and data preprocessing.
+- Explored data analysis and model development.
+
+**Data Analytics Trainee | Dysmech Competency Services Pvt. Ltd.**  
+*August 2023 – February 2024*
+
+- Worked with SQL and Power BI.
+- Performed exploratory data analysis and dashboard development.
+
+**IoT Trainee | Dysmech Competency Services Pvt. Ltd.**  
+*November 2022 – March 2023*
+
+- Worked on IoT-based projects.
+- Explored real-time monitoring using ThingWorx.
+
+## Education
+
+**Bachelor of Technology – Electronics & Telecommunication Engineering**
+
+Suryodaya College of Engineering and Technology  
+Rashtrasant Tukadoji Maharaj Nagpur University
+
+## Achievements & Leadership
+
+- 1st Rank – National Debate Competition, TECH-KRUTI 2K25.
+- 1st Rank – International Project Paper Presentation, 2025.
+- 2nd Rank – Datathon, ENVISION 2025.
+- 2nd Rank – BIOFUSION Techfest Paper Presentation, 2025.
+- Best Anchor Award.
+- Former Vice President – Student Council.
+
+## GitHub Analytics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=DNYANA645&show_icons=true&theme=github_dark&hide_border=true" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=DNYANA645&theme=github-dark-blue&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DNYANA645&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/dnyanesh-shinde-622706310
+- GitHub: https://github.com/DNYANA645
+- Email: dnyaneshshinde645@gmail.com
 
 ---
 
-## ❤️ GitHub Views & Followers
-
-<a href="https://github.com/DNYANA645">
-  <img src="https://komarev.com/ghpvc/?username=DNYANA645&color=blueviolet">
-</a>
-<a href="https://github.com/DNYANA645?tab=followers">
-  <img src="https://img.shields.io/github/followers/DNYANA645?label=Followers&style=social" alt="GitHub Badge">
-</a>
+<p align="center">
+  <i>Focused on quality, driven by curiosity, and committed to continuous engineering growth.</i>
+</p>
